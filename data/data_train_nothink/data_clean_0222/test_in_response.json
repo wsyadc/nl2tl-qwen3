@@ -1,0 +1,4838 @@
+[
+  {
+    "index": 3,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever the transition action that (prop_1) gets observed, then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the transition action that (prop_1) gets detected and (prop_4) then in response without any delay (prop_2) or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_4) imply (prop_2 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 44,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When (prop_2), or the event that (prop_3) happens, then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 75,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_3), and (prop_4), then in response (prop_1) and right away (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_4) imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 77,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_1) then in response (prop_2) and in no time (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 79,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that (prop_2), then in response in no time (prop_1), and (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 83,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_3), and (prop_2), then in response the subsequent condition will not be true: (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply negation (globally prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 94,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when the transition action that (prop_2) does not take place or (prop_1), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 106,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_1), and (prop_3) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 108,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that the transition action that (prop_2) gets observed and (prop_1) then in response finally there must be a certain time point after between 1878 to 5504 time units, at which (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply finally [1878,5504] (globally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 132,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_2), then in response there shall exist a certain time instant in the future before the end of the execution, at which (prop_1), before that (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 until prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 147,
+    "messages": [
+      {
+        "role": "user",
+        "content": "While (prop_1) or (prop_2), then in response for each moment in the following 168 to 1077 time units at a time in the future before the end of the execution the transition action that (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply globally [168,1077] (finally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 156,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_1), then in response simultaneously (prop_3) and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 180,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_3) and (prop_1) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 205,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the event that (prop_1) or (prop_3), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 207,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_1), and (prop_3), then in response finally at a certain moment during the next 50 to 55 time units, (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply finally [50,55] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 210,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_1) or (prop_2) then in response for every moment during the subsequent 8725 to 12560 time units, there has to be sometime in the next 6626 to 7357 time units finally, at which the scenario that (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply globally [8725,12560] (finally [6626,7357] prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 214,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_1) and (prop_2), then in response (prop_3) then uninterruptedly this condition will have to keep for every moment within the first 7174 to 8268 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply globally [7174,8268] prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 217,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If the scenario that (prop_3) is observed then in response right away (prop_1) and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 233,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When either (prop_2) or (prop_3) happens, during the subsequent 32 to 53 time units the scenario (prop_1) should take place in response within the next 59 to 100 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply globally [32,53] (finally [59,100] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 258,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever the scenario that (prop_1) is detected, then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 261,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If the transition action that (prop_2) is observed then in response the scenario that (prop_3) will have to get observed at the same time instant, and the event that (prop_1) occurs at once."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 263,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, in case that the transition action that (prop_3) gets detected then in response immediately (prop_2) or at the same moment the event that (prop_1) never happens."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 305,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when the event that (prop_2) is detected, then in response promptly (prop_1), and without any delay (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 312,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_1) and the scenario that (prop_3) happens then in response at the same time instant (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 319,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_2) and (prop_3) then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 327,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the event that (prop_1) or (prop_2), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 331,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_1), and (prop_2), then in response without any delay (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 335,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when the event that (prop_2) takes place then in response instantly (prop_1), or the transition action that (prop_3) should be instantly detected."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 352,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that the event that (prop_3) doesn't occur, or (prop_2), then in response for each time instant during the next 5620 to 10176 time units, (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply globally [5620,10176] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 366,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_2) then in response (prop_1) and in no time (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 367,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_3) or (prop_2) then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 395,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the transition action that (prop_1) is detected, then in response right away (prop_3), and promptly (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 404,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when the scenario that (prop_3) occurs, and (prop_2), then in response (prop_1) then this scenario ought to remain consistently for every time instant within the coming 501 to 6608 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply globally [501,6608] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 405,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the scenario that (prop_2) is detected then in response (prop_3) and without any delay (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 425,
+    "messages": [
+      {
+        "role": "user",
+        "content": "While (prop_3) then in response (prop_1) and in no time (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 428,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the scenario that (prop_1) happens then in response the event that (prop_3) has to be detected at the same time instant, and at once (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 431,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when the scenario that (prop_1) takes place then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 440,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever (prop_1) or (prop_3) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 443,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_1) and (prop_3), then in response at the same time (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 449,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, whenever (prop_1), or the scenario that (prop_3) gets detected, then in response (prop_2) and this scenario has to remain uninterruptedly for every moment in the coming 5261 to 6461 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply globally [5261,6461] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 485,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When the event that (prop_2) doesn't take place and (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 487,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_4), and (prop_1) then in response immediately (prop_2) and the event that (prop_3) will occur right away."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_4 and prop_1) imply (prop_2 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 494,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that (prop_2) or (prop_4), then in response (prop_3) and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_4) imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 505,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_1), and (prop_2) then in response at a certain moment within the subsequent 1586 to 7211 time units (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply finally [1586,7211] (globally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 506,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_3) or the scenario that (prop_2) happens then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 509,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_1) and (prop_3), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 511,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_3), and (prop_2), then in response there is a certain time instant in the next 4576 to 8161 time units, at which finally the event that (prop_1) is observed."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply finally [4576,8161] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 513,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_1) and (prop_3) then in response at the same moment (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 522,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if the scenario that (prop_3) takes place, then in response (prop_2) and at the same moment (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 541,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When either (prop_1) or (prop_3) happens, the scenario (prop_2) should take place in response within the next 5563 to 14528 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply finally [5563,14528] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 561,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_3), or (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 569,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, whenever (prop_1), or the scenario that (prop_3) gets detected, then in response (prop_2) and this scenario has to remain uninterruptedly for every moment in the coming 12 to 25 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply globally [12,25] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 573,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_1) and (prop_3) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 578,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the event that (prop_3) happens, then in response the event that (prop_1) must occur promptly, and without any delay (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 584,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that the transition action that (prop_2) happens, then in response promptly (prop_3) and at the same time point (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 590,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, whenever the transition action that (prop_2) takes place, then in response (prop_1) or the scenario that (prop_3) should take place instantly."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 601,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_2) or (prop_1) then in response at a time after between 4403 to 9469 time units, in the future until the simulation ends, uninterruptedly (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply finally [4403,9469] (globally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 605,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_3), then in response instantly (prop_1) or (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 or prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 610,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the scenario that (prop_3) happens, then in response (prop_1), and without any delay (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 619,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when the transition action that (prop_3) is observed, or the event that (prop_1) happens, then in response at sometime in the future, (prop_2) and this scenario ought to last all the time in the future before the end of the simulation."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply finally (globally prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 623,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When the event that (prop_3) takes place then in response (prop_1) or (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 or prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 625,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_3) then in response there will have to exist a time in the future before the execution ends, at which eventually (prop_1), before that (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 until prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 628,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_1) and (prop_3) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 650,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that the scenario that (prop_2) is observed, then in response (prop_1) or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 654,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_3), and (prop_1), then in response (prop_2), and (prop_4)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply (prop_2 and prop_4))"
+      }
+    ]
+  },
+  {
+    "index": 665,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that (prop_2) and (prop_1), then in response for every time instant in the next 5 to 24 time units consistently (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply globally [5,24] prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 674,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the event that (prop_2) occurs then in response at the same time the transition action that (prop_3) should get detected and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 681,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if the transition action that (prop_3) is detected then in response the event that (prop_1) will have to take place simultaneously, and immediately (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 685,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the scenario that (prop_2) gets detected then in response at the same time (prop_3), or (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 687,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_1), and the scenario that (prop_2) is detected, then in response for each moment within the first 3389 to 4825 time units, there will have to exist a certain time point in the future before the execution ends eventually, at which (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply globally [3389,4825] (finally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 721,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If the scenario (prop_2) is detected, then in response (prop_3) and (prop_1) should happen."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 753,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when the transition action that (prop_1) does not get observed and the scenario that (prop_4) happens then in response simultaneously the event that (prop_2) does not occur, and (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_4) imply (prop_2 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 766,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_1), or (prop_2) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 773,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_3), then in response there should be a time within the following 8796 to 9538 time units, at which (prop_1), and until then (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 until [8796,9538] prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 774,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when the event that (prop_2) gets observed, then in response at the same time (prop_1), or at the same time point the event that (prop_3) shall not occur."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 775,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_2), or (prop_3), then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 784,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_1), and (prop_4), then in response the scenario that (prop_2) should occur at the same time point or at the same moment the event that (prop_3) ought not to take place."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_4) imply (prop_2 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 800,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_2) or (prop_3) happens, then (prop_1) will happen in response."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 823,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that the event that (prop_3) happens, then in response there exists a certain time instant in the future, at which (prop_2), and before this continuously (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 until prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 831,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If the transition action that (prop_2) gets detected, then in response simultaneously the scenario that (prop_3) has to get observed and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 835,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the event that (prop_1) occurs then in response instantly the scenario that (prop_2) will have to get detected, or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 846,
+    "messages": [
+      {
+        "role": "user",
+        "content": "During the interval that (prop_1) and (prop_2), then in response at the same time point (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 858,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the event that (prop_1) or (prop_3), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 861,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_1), and (prop_2), then in response for each moment in the future until the end of the execution, there shall be eventually a certain time point in the future, at which the transition action that (prop_3) has to get observed."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply globally (finally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 863,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_2), and the event that (prop_4) gets observed then in response (prop_1), and till then (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_4) imply (prop_1 until prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 872,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When (prop_2), and (prop_1) then in response for every time point in the future until the execution ends there will have to be a time in the future before the execution ends ultimately, at which (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply globally (finally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 884,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that the transition action that (prop_1) gets detected, then in response promptly (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 889,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever the event that (prop_2) happens and (prop_4) then in response at once (prop_3), and promptly (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_4) imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 898,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_2) or the event that (prop_1) is detected then in response (prop_3) then this scenario shall hold all the time for every time instant during the next 2463 to 11748 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply globally [2463,11748] prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 948,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_2) or (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 949,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_1) and (prop_3), then in response for every time instant in the coming 4414 to 12837 time units, continuously (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply globally [4414,12837] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 958,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_3), and (prop_2), then in response at the same time point (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 969,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_3), and (prop_1) then in response there should be eventually a certain moment starting between 20 to 43 time units, at which (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply finally [20,43] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 973,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When there ultimately exists a certain time point during the next 59 to 65 time units, at which (prop_3), before this (prop_2) then in response the subsequent condition will not be true: there exists a certain time instant in the future before the end of the simulation, at which (prop_1), until then without interruption the transition action that (prop_4) will never get detected."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 until [59,65] prop_2) imply negation (prop_1 until prop_4))"
+      }
+    ]
+  },
+  {
+    "index": 976,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_2), then in response in no time (prop_3), and simultaneously the transition action that (prop_1) ought to get detected."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 997,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is required that at some point in the future (prop_2) and (prop_3) should be observed together, and then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "(finally (prop_2 and prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1003,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if (prop_1) or (prop_3) then in response right away (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1008,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_3) then in response (prop_2), or (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1011,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the event that (prop_1) gets detected then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1022,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1039,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_2) and (prop_3) then in response at the same time (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1057,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that until at a certain time point during the 8638 to 14402 time units either the scenario that (prop_3) and (prop_4) should be detected then in response (prop_1), starting from that time point (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "(((prop_3 and prop_4) imply prop_1) until [8638,14402] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1060,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_2), or (prop_1) then in response instantly (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1076,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_2) then in response (prop_3) and then this scenario will have to consecutively keep until at a certain time point during the subsequent 7465 to 13033 time units ultimately (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 until [7465,13033] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1080,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_2) or the scenario that (prop_3) takes place then in response the transition action that (prop_1) needs to occur without any delay."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1087,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_1), then in response the transition action that (prop_2) will have to happen instantly, or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1095,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the scenario that (prop_1) takes place, then in response at once (prop_2) or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1103,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case the scenario (prop_2) happens, (prop_3) will happen in response within the first 10 to 82 time units, and (prop_1) will happen until then."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 until [10,82] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1114,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that the scenario that (prop_1) is observed, then in response instantly (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1120,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_3) or (prop_1), then in response at the same time point (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1124,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_2) and the event that (prop_3) gets detected, then in response for every time instant in the next 17 to 51 time units there will have to eventually exist a time in the future before the simulation ends, at which (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_3) imply globally [17,51] (finally prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1129,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_3), or (prop_2) then in response during the subsequent 2078 to 5509 time units, continuously (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply globally [2078,5509] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1132,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_1) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1133,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that the scenario that (prop_3) doesn't get observed, or (prop_4) then in response in no time (prop_2), or (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_4) imply (prop_2 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1157,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever (prop_2), or (prop_3), then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1165,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the event that (prop_3) happens, then in response at the same time point (prop_1), and the scenario that (prop_2) gets observed immediately."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 1179,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that the transition action that (prop_2) is detected or the scenario that (prop_1) is observed then in response without any delay (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1201,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that at each time instant in the next 149 to 154 time units the scenario that (prop_2) should be observed, then in response (prop_3) should happen, or else if (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "((globally [149,154] prop_2 imply prop_3) or prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1202,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_3) and (prop_2) then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1220,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while the transition action that (prop_2) doesn't get detected, or (prop_1), then in response for each time point in the future before the end of the execution there will ultimately exist a certain time point within the first 80 time units, at which the event that (prop_3) ought to occur."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply globally (finally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1228,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, in case that (prop_4), and (prop_2) then in response simultaneously (prop_3), and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_4 and prop_2) imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1262,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that the scenario that (prop_2) is observed or (prop_3), then in response at the same time instant (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1263,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever (prop_1) and (prop_3), then in response there must finally exist a time in the next 10 to 20 time units, at which (prop_4), and until then (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply (prop_4 until [10,20] prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 1269,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_1) then in response the transition action that (prop_2) has to occur promptly, and starting without any delay (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1273,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_1) or (prop_2), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1275,
+    "messages": [
+      {
+        "role": "user",
+        "content": "During the interval that (prop_3) and (prop_1), then in response right away the event that (prop_2) ought to be observed."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1279,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_3), then in response (prop_2), and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1286,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_3), then in response right away (prop_2) or (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1293,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_1), or (prop_3), then in response starting without any delay the event that (prop_2) needs to occur."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1311,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that (prop_1) or (prop_3), then in response at the same time (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1327,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_2), and (prop_1), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1340,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_1) then in response in no time (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1343,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever the transition action that (prop_2) happens then in response (prop_1) or right away (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1344,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever (prop_3), or (prop_2) then in response there is a certain moment in the future before the simulation ends, at which (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply finally prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1361,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_1), then in response for every time point in the next 59 to 68 time units (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply globally [59,68] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1365,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that (prop_3) or (prop_1), then in response (prop_4), and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply (prop_4 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 1368,
+    "messages": [
+      {
+        "role": "user",
+        "content": "While (prop_2) and (prop_3) then in response there will be a certain time instant in the future before the execution ends finally, after which (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_3) imply finally (globally prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1431,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the scenario that (prop_2) is observed, then in response the scenario that (prop_1) will get detected at the same moment, and (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1440,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If the event that (prop_1) takes place, and (prop_3) then in response right away (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1442,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_3), or (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1454,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_3), and (prop_1), then in response in no time (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1473,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_3), or (prop_1) then in response immediately (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1474,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_1) and (prop_3), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1475,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_3), and the scenario that (prop_2) happens, then in response for each time point in the future until the end of the execution, there ought to exist sometime within the first 46 time units, at which finally the transition action that (prop_1) occurs."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply globally (finally prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1499,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_2) and (prop_1), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1532,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the event that (prop_2) is detected, or (prop_1), then in response simultaneously (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1543,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_1), and (prop_2), then in response there should be a certain moment in the subsequent 3486 to 8196 time units eventually, at which in the future till the execution ends (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply finally [3486,8196] (globally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1549,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that the transition action that (prop_3) is detected and (prop_2) then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1558,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_2), then in response in no time (prop_3), or without any delay (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1567,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1573,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever the scenario that (prop_2) is detected, then in response immediately (prop_3), or (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1575,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as the transition action that (prop_1) takes place, then in response starting without any delay (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1585,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When the transition action that (prop_1) happens, then in response ultimately there must be sometime in the future before the end of the execution, at which the transition action that (prop_2) will get observed, and till then (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 until prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1586,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If the event that (prop_2) occurs, then in response without any delay (prop_1), or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1614,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_2) and (prop_1), then in response at the same time point (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1618,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the event that (prop_4) is observed, or (prop_1), then in response the event that (prop_3) has to be detected simultaneously or right away (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_4 or prop_1) imply (prop_3 or prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 1662,
+    "messages": [
+      {
+        "role": "user",
+        "content": "During the interval that (prop_2), or (prop_3) then in response at the same moment (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1673,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_2) or (prop_1), then in response (prop_3) or at the same time instant the scenario that (prop_4) must never be observed."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply (prop_3 or prop_4))"
+      }
+    ]
+  },
+  {
+    "index": 1689,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_2) and (prop_1), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1706,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever (prop_3) and (prop_2) then in response for every moment during the coming 21 to 27 time units eventually the event that (prop_1) will be detected at a certain moment in the coming 0 to 1 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply globally [21,27] (finally [0,1] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1707,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as the scenario that (prop_2) gets detected then in response (prop_1), or the transition action that (prop_3) ought to instantly get detected."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1714,
+    "messages": [
+      {
+        "role": "user",
+        "content": "During the interval that (prop_1) and (prop_3), then in response at the same time point (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1735,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when the event that (prop_2) is observed or the event that (prop_1) happens then in response (prop_3) and then this scenario needs to keep without interruption for each time point during the first 52 to 72 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply globally [52,72] prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1739,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when the transition action that (prop_2) is detected, then in response at once (prop_3) and in no time (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1767,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_3) and the scenario that (prop_2) happens then in response at the same time instant (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1771,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_3), or (prop_1) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1778,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that (prop_2) or (prop_1), then in response finally after a certain time point during the first 8208 time units, within the subsequent 724 time units (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply finally [8208,8208] (globally [0,724] prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1781,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the transition action that (prop_1) is detected, then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1782,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_2), or (prop_1) then in response there ought to ultimately exist a certain time instant in the future, at which (prop_4), and till then consecutively (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply (prop_4 until prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1784,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that the transition action that (prop_1) is observed, then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1789,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if the scenario that (prop_2) is detected then in response (prop_1), or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1796,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, in case that (prop_1) and (prop_3) then in response right away (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1812,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the scenario that (prop_2) happens, then in response at the same moment (prop_3) and at the same time point (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1831,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_1) and (prop_2) happen, then (prop_4) and (prop_3) will happen in response."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply (prop_4 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1849,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_3), or the transition action that (prop_1) takes place then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1857,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the transition action that (prop_1) happens, then in response the event that (prop_3) must be finally observed at a certain moment during the following 3147 to 11583 time units, before that consecutively (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 until [3147,11583] prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 1869,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the event that (prop_1) occurs then in response at once (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 1882,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_3), and (prop_2), then in response finally at a certain moment during the next 9002 to 16458 time units, (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply finally [9002,16458] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1884,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that the event that (prop_2) is observed then in response (prop_1) and (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1920,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, in case that (prop_2), and (prop_3), then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1944,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_2) or (prop_3) then in response immediately (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1952,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that (prop_3) and (prop_2), then in response without any delay (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1955,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_2) or (prop_3) then in response at the same time instant (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1961,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When the event that (prop_1) happens then in response the transition action that (prop_3) and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 1963,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as the scenario that (prop_3) gets detected then in response (prop_1), or the transition action that (prop_2) ought to instantly get detected."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 or prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 1965,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_2) or (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 1971,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when the transition action that (prop_2) occurs, then in response (prop_1), or instantly (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 1975,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_3), or (prop_4) then in response without any delay (prop_2), and the scenario that (prop_1) must be observed at the same time point."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_4) imply (prop_2 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 1983,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_3) and (prop_2), then in response at the same moment (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 1994,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that the transition action that (prop_2) gets detected, then in response (prop_3) and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2010,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that (prop_3), or (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2015,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the scenario that (prop_1) isn't observed and (prop_3), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2018,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_3), then in response immediately (prop_2), and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_3), and (prop_1), then in response after a certain moment in the coming 6 to 35 time units, (prop_2) and then this scenario always holds for each moment during the next 10 to 16 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply finally [6,35] (globally [10,16] prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2038,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when the scenario that (prop_3) gets detected, then in response at the same time instant (prop_1) or right away (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 or prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2065,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_3), and (prop_2) then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 2070,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when the event that (prop_3) takes place then in response (prop_2) and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2073,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_1), or (prop_2) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2074,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when the scenario that (prop_3) occurs and (prop_1) then in response there will have to be a certain time instant in the future before the end of the simulation ultimately, after which consistently (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply finally (globally prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2080,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When either (prop_1) or (prop_3) happens, the scenario (prop_2) should take place in response within the next 59 to 100 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply finally [59,100] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2085,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When (prop_1), then in response for every time instant within 77 to 86 time units, (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply globally [77,86] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2099,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that (prop_1) or the scenario that (prop_2) gets detected, then in response promptly the scenario that (prop_3) will happen."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2108,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when the event that (prop_2) takes place, or (prop_1), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2122,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the event that (prop_2) gets detected, and (prop_4), then in response in no time (prop_1) or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_4) imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2127,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_1), and (prop_2), then in response there will finally exist sometime in the future before the end of the execution, at which uninterruptedly (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply finally (globally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2130,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_1), and (prop_2), then in response without any delay (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2132,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_2), and (prop_1), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2139,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_1) and (prop_2), then in response at the same time point (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2141,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, in case that (prop_1), and (prop_2), then in response immediately (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2149,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, in case that the transition action that (prop_3) takes place then in response promptly (prop_2), or without any delay (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2177,
+    "messages": [
+      {
+        "role": "user",
+        "content": "While (prop_1), or (prop_2), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2199,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When the event that (prop_2) gets observed then in response (prop_3), and right away (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2206,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_2), and (prop_3), then in response after a certain moment in the coming 5239 to 10460 time units, (prop_1) and then this scenario always holds for each moment during the next 2105 to 6810 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_3) imply finally [5239,10460] (globally [2105,6810] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2224,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_3) and (prop_1), then in response in no time (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2270,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_3), then in response (prop_1), and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2307,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_1), or (prop_2), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2324,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when the scenario that (prop_2) happens, then in response (prop_3) or (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2328,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_1) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2330,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_2) and (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2333,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the scenario that (prop_3) gets observed, and (prop_1), then in response for every moment within the next 2022 to 11506 time units there must be a certain time instant within the first 1958 time units, at which the scenario that (prop_2) mustn't get observed eventually."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply globally [2022,11506] (finally [0,1958] prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2337,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_1) and (prop_2), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2348,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when the transition action that (prop_3) happens, then in response (prop_2), and the scenario that (prop_1) needs to be detected at once."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2352,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_2) and (prop_1), then in response in no time (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2360,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_3) or the event that (prop_1) happens, then in response for each time instant in the future till the execution ends, ultimately (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply globally (finally prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2362,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the event that (prop_3) happens and the scenario that (prop_2) occurs, then in response for each time point in the first 8 to 92 time units, the event that (prop_1) has to get detected at a certain time point after between 65 to 65 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply globally [8,92] (finally [65,65] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2390,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the event that (prop_1) happens, then in response at the same time point (prop_2), and the scenario that (prop_3) gets observed immediately."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2407,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_1) and (prop_2) then in response simultaneously (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2410,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_3) and (prop_2), then in response after sometime in the future before the end of the execution (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply finally (globally prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2419,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_3) and (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2431,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_3) and (prop_2), then in response there is eventually sometime in the future before the end of the simulation, at which (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply finally prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 2438,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the event that (prop_1) then in response there must be a certain time instant within the next 1428 to 4497 time units, at which (prop_2), before that (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 until [1428,4497] prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2440,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When (prop_1), and (prop_3) then in response instantly (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2465,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if the transition action that (prop_3) is observed or (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2476,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_4) or (prop_1) then in response ultimately there will be a certain time point in the future before the end of the execution, at which (prop_2), and before this (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_4 or prop_1) imply (prop_2 until prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2497,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_1), or the transition action that (prop_2) is observed then in response immediately (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2503,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_1), or (prop_3) then in response the condition that (prop_2) isn't true."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply negation (globally prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2519,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_3), and (prop_2), then in response right away (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 2520,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_1) or (prop_2), then in response simultaneously (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2523,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_3) and (prop_2), then in response promptly (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 2538,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_4), and the event that (prop_3) is detected then in response (prop_2) and this condition has to hold until at a time during the subsequent 30 to 91 time units, (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_4 and prop_3) imply (prop_2 until [30,91] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2544,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if the event that (prop_1) gets observed then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2552,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever (prop_1) then in response in no time (prop_3) or (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 or prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2562,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, whenever the event that (prop_1) gets observed or (prop_2) then in response there is sometime in the future before the end of the execution eventually, at which (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply finally prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2577,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that the scenario that (prop_1) gets observed, then in response (prop_3), and the transition action that (prop_2) will have to be observed at the same time."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2579,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the transition action that (prop_2) gets observed, then in response promptly (prop_3) and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2584,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_2) and (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2596,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that (prop_3) and (prop_1), then in response there should be a certain time point in the future before the execution ends, at which (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply finally prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2606,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the transition action that (prop_3) gets observed, then in response promptly (prop_1) and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2624,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_2) or (prop_3) then in response there will have to exist a certain time point starting between 3212 to 5821 time units, at which (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply finally [3212,5821] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 2629,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the scenario that (prop_2) happens then in response the event that (prop_1) has to be detected at the same time instant, and at once (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2650,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when the event that (prop_3) takes place then in response there must exist a time in the future before the end of the simulation, at which (prop_2), and till then (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 until prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2653,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_2), then in response (prop_1), and right away (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2661,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_1) and (prop_2), then in response without any delay (prop_3) and immediately (prop_4)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply (prop_3 and prop_4))"
+      }
+    ]
+  },
+  {
+    "index": 2663,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_4), or (prop_2) then in response (prop_1), and the transition action that (prop_3) must be observed at the same time instant."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_4 or prop_2) imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2687,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when the event that (prop_2) gets detected then in response there is a certain time point in the future before the simulation ends, at which the event that (prop_3) should get detected ultimately, and before that (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 until prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2697,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_2) and (prop_1) then in response the condition that (prop_3) shouldn't be true."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply negation (finally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2704,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_2) and (prop_1), then in response for each time point during the following 28 to 48 time units finally there shall exist a time in the future before the execution ends, at which (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply globally [28,48] (finally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2712,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_2) and (prop_3), then in response ultimately after a certain time instant within the next 22 to 49 time units, in the future until the end of the simulation, (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_3) imply finally [22,49] (globally prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2724,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_3), and (prop_1) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2726,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when the scenario that (prop_2) takes place, then in response (prop_3), and the transition action that (prop_1) shall simultaneously get observed."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2733,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that (prop_3) or (prop_2), then in response finally after a certain time point during the first 0 time units, within the subsequent 4 time units (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply finally [0,0] (globally [0,4] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2748,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, whenever the transition action that (prop_1) happens, then in response (prop_2) and (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2750,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if (prop_1) and the event that (prop_2) takes place then in response at the same time (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2761,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_1) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2762,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_1) then in response (prop_2) or at the same time (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2808,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever (prop_2), and (prop_1) then in response there will have to be ultimately a certain time instant in the coming 16 to 85 time units, at which (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply finally [16,85] prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2809,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when the scenario that (prop_2) gets detected, then in response immediately (prop_3) and in no time (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2821,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_3) and the event that (prop_4) doesn't occur then in response at once the scenario that (prop_2) must not get detected, or (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_4) imply (prop_2 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2825,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the event that (prop_1) is detected, or (prop_2), then in response promptly (prop_4) or without any delay (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply (prop_4 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2845,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when the transition action that (prop_1) takes place and (prop_3), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2856,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if the transition action that (prop_3) occurs then in response immediately (prop_1) and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2874,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if the event that (prop_2) occurs then in response at the same time (prop_1), or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2880,
+    "messages": [
+      {
+        "role": "user",
+        "content": "For every time instant in the range 1484 to 1942, if (prop_3) is detected then in response (prop_1) should also be detected, and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "(globally [1484,1942] (prop_3 imply prop_1) and prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2881,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if the transition action that (prop_2) takes place or (prop_4), then in response right away (prop_3) and promptly (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_4) imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2885,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when the event that (prop_3) is detected, then in response promptly (prop_2), and without any delay (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 2889,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, in case that (prop_1), or (prop_2), then in response there should be a certain moment in the future before the simulation ends eventually, after which (prop_3) and then this scenario must uninterruptedly sustain in the future before the simulation ends."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply finally (globally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2897,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_1), then in response in no time (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2924,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when the scenario that (prop_1) takes place then in response in no time (prop_2), or at the same moment (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 2925,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_1), and (prop_3), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2935,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_3) and (prop_2), then in response at the same time (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 2948,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_2) and (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 2951,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, in case that the transition action that (prop_1) is observed or the transition action that (prop_3) takes place then in response the scenario that (prop_2) shall promptly not take place."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 2971,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_1), and (prop_3) then in response at a certain moment within the subsequent 1 to 2 time units (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply finally [1,2] (globally prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2994,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when the event that (prop_3) occurs, and (prop_1) then in response there needs to ultimately exist a time during the following 5744 to 11900 time units, at which (prop_2) and then this scenario will be sustaining uninterruptedly in the future before the execution ends."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply finally [5744,11900] (globally prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 2996,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_1), or (prop_2), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3007,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_3) or the scenario that (prop_2) takes place then in response in the future till the end of the simulation uninterruptedly (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply globally prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3009,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that the transition action that (prop_3) takes place then in response the transition action that (prop_1) has to happen at the same time point and at the same moment (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3018,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when the scenario that (prop_1) gets detected, then in response immediately (prop_3) and in no time (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3019,
+    "messages": [
+      {
+        "role": "user",
+        "content": "During the interval that (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3040,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When the scenario that (prop_1) is detected, then in response (prop_2), and (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3043,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_1) and (prop_3), then in response there has to exist a time within 13 to 31 time units, at which the scenario that (prop_2) has to happen finally."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply finally [13,31] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3053,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that at each time instant in the next 4475 to 5227 time units the scenario that (prop_2) should be observed, then in response (prop_3) should happen, or else if (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "((globally [4475,5227] prop_2 imply prop_3) or prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3073,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever the scenario that (prop_1) is observed, then in response the transition action that (prop_2) should be promptly detected and at the same time instant (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3078,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever the event that (prop_3) occurs, then in response (prop_2) or (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3080,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_3), or (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3087,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_1) and (prop_4) then in response there is a certain time point during the first 1 to 10 time units, at which (prop_2), and until then consistently (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_4) imply (prop_2 until [1,10] prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3107,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_1), or (prop_2), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3110,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that (prop_1), then in response at the same time instant (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3111,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if (prop_1), and the event that (prop_2) is observed then in response consecutively (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3127,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if (prop_3) and the event that (prop_2) occurs, then in response there must exist a certain time instant during the following 26 to 73 time units, at which the transition action that (prop_1) will occur finally."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply finally [26,73] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3136,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that (prop_1) or the event that (prop_3) doesn't happen then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3139,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_2) and (prop_1), then in response for each time point during the following 9198 to 10197 time units finally there shall exist a time in the future before the execution ends, at which (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply globally [9198,10197] (finally prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3148,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if (prop_1), then in response (prop_3), and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3156,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When (prop_3), or the scenario that (prop_1) gets detected then in response the condition that uninterruptedly (prop_2) should not be true."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply negation (globally prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3180,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_1) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3192,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_4), and (prop_2) then in response the transition action that (prop_1) will eventually not happen at a certain time instant in the future before the end of the execution, and till then (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_4 and prop_2) imply (prop_1 until prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3196,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_1) and (prop_2), then in response there has to exist a time within 7891 to 11933 time units, at which the scenario that (prop_3) has to happen finally."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply finally [7891,11933] prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3203,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the scenario that (prop_1) is observed, then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3206,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the event that the transition action that (prop_2) does not take place, or (prop_3), then in response for each time instant in the following 89 to 96 time units (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply globally [89,96] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3209,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the transition action that (prop_2) happens or (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3218,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_2) and this condition will be remaining consecutively till (prop_3), then in response for each moment in the coming 55 time units, at a certain time instant starting at most 0 time units eventually (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 until prop_3) imply globally [0,55] (finally [0,0] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3221,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_2) or (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3224,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_1), and (prop_2), then in response there is a certain time instant in the next 18 to 100 time units, at which finally the event that (prop_3) is observed."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply finally [18,100] prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3226,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever (prop_2) that (prop_1), then in response at a certain time instant in the future before the simulation ends, the scenario that (prop_3) will finally not get detected."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply finally prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3236,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, whenever (prop_1) and (prop_2), then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3258,
+    "messages": [
+      {
+        "role": "user",
+        "content": "While (prop_3) and (prop_1) then in response ultimately (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply finally prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3284,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, whenever (prop_2) then in response (prop_3), and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3298,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_1) then in response there has to be a certain moment in the next 3 to 45 time units, at which the scenario that (prop_2) ultimately takes place."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply finally [3,45] prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3301,
+    "messages": [
+      {
+        "role": "user",
+        "content": "While (prop_2), then in response at once (prop_1), and (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3308,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that when (prop_3) or the scenario that (prop_2) then in response starting without any delay the event that (prop_1) doesn't happen."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3320,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case (prop_2), or (prop_3) then in response (prop_1), and the transition action that (prop_4) must be observed at the same time instant."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply (prop_1 and prop_4))"
+      }
+    ]
+  },
+  {
+    "index": 3353,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_1) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3359,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that (prop_1), and (prop_3), then in response (prop_2), and (prop_4)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply (prop_2 and prop_4))"
+      }
+    ]
+  },
+  {
+    "index": 3377,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_2) and the event that (prop_1) doesn't occur then in response at once the scenario that (prop_4) must not get detected, or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply (prop_4 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3380,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_2) and (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3393,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case that the scenario that (prop_3) is detected then in response at a certain time point during the first 26 to 73 time units the scenario that (prop_1) should happen ultimately, and before this (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 until [26,73] prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3394,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that while (prop_1) then in response without any delay (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3400,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_3), then in response the event that (prop_2) simultaneously occurs and (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3401,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_1), then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3419,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever the scenario that (prop_3) gets detected, then in response at the same time point the event that (prop_1) has to take place or (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_1 or prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3427,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the event that (prop_3) or (prop_2) then in response instantly (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3442,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the event that (prop_1) happens and the scenario that (prop_2) occurs, then in response for each time point in the first 8017 to 8066 time units, the event that (prop_3) has to get detected at a certain time point after between 65 to 65 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply globally [8017,8066] (finally [8017,8066] prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3459,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When the scenario that (prop_2) occurs, then in response without any delay (prop_1), or in no time (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3466,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the transition action that (prop_2) gets observed, or (prop_4), then in response without any delay the scenario that (prop_1), and simultaneously (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_4) imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3480,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when the event that (prop_3) gets observed, then in response at the same time (prop_2), or at the same time point the event that (prop_1) shall not occur."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 or prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3483,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_1) and (prop_2), then in response there needs to exist a certain time instant within the next 8499 to 16703 time units, at which the event that (prop_3) has to eventually get observed."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_2) imply finally [8499,16703] prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3484,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_3), or (prop_1) then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3503,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_1) and (prop_4) then in response there is a certain time point during the first 7877 to 12065 time units, at which (prop_2), and until then consistently (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_4) imply (prop_2 until [7877,12065] prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3504,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the event that (prop_2) happens then in response (prop_1) and starting without any delay (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3521,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, whenever (prop_2) or (prop_3) then in response at once (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3537,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In case (prop_1), then in response (prop_3), and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3556,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that whenever the scenario that (prop_1) takes place then in response (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3559,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_3) and (prop_2) then in response for each time instant in the coming 734 to 2066 time units, ultimately (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply globally [734,2066] (finally prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3566,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_3) or (prop_2), then in response for every moment in the future before the execution ends there will be a certain moment during the next 13 to 97 time units ultimately, at which the scenario that (prop_1) will be detected."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply globally (finally prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3601,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_3) and (prop_1) then in response there has to finally exist a certain time point in the future before the end of the execution, at which (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply finally prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3602,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When the event that (prop_1) is observed, then in response consistently (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3629,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that (prop_2) and (prop_3), then in response for every time point during the coming 20 time units there will have to exist a certain time instant during the coming 0 to 8 time units, at which the transition action that (prop_1) will have to be detected ultimately."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_3) imply globally [0,20] (finally [0,8] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3632,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When (prop_1) then in response at the same time point (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3637,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that (prop_1), and the transition action that (prop_3) does not get observed then in response after a time in the future before the end of the simulation, (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 and prop_3) imply finally (globally prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3654,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, in case that the event that (prop_2) is detected, then in response immediately the scenario that (prop_1) will have to happen, and at the same moment (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_1 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3660,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that everytime when (prop_3) or (prop_4), then in response (prop_1) and consistently this scenario will continue until at a time during the first 8362 to 10062 time units, (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_4) imply (prop_1 until [8362,10062] prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3666,
+    "messages": [
+      {
+        "role": "user",
+        "content": "If (prop_3) or (prop_1) then in response without any delay (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3674,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When (prop_2) or (prop_3), then in response there should be a time after between 2033 to 4658 time units eventually, at which (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_3) imply finally [2033,4658] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3684,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, while (prop_1), or (prop_2) then in response immediately (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_2) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3685,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Everytime when (prop_3) and then consecutively this condition will be lasting for each moment during the subsequent 74 time units then in response (prop_1), (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (globally prop_3 imply (prop_1 until prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3692,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if the event that (prop_1) happens or (prop_4) then in response starting without any delay the event that (prop_2) or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_4) imply (prop_2 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3712,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when (prop_2), or (prop_1) then in response (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3718,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, everytime when the event that (prop_1) takes place then in response (prop_2) or (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 or prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3725,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the case the event that (prop_1) occurs then in response (prop_3) and (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_3 and prop_2))"
+      }
+    ]
+  },
+  {
+    "index": 3729,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that in case that (prop_1) or (prop_3), then in response simultaneously (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_1 or prop_3) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3746,
+    "messages": [
+      {
+        "role": "user",
+        "content": "When the event that (prop_3) doesn't happen, and the transition action that (prop_1) happens then in response simultaneously (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_1) imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3748,
+    "messages": [
+      {
+        "role": "user",
+        "content": "As soon as (prop_2) or the scenario that (prop_1) occurs, then in response at the same time (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 or prop_1) imply prop_3)"
+      }
+    ]
+  },
+  {
+    "index": 3759,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when the scenario that (prop_2) occurs, then in response (prop_3) and at once (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_2 imply (prop_3 and prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3781,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, if (prop_3) then in response (prop_2) and then this scenario will have to consecutively keep until at a certain time point during the subsequent 790 to 5296 time units ultimately (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_3 imply (prop_2 until [790,5296] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3785,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In the event that (prop_3) or (prop_2), then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 or prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3794,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, when (prop_2) and (prop_3), then in response the scenario that (prop_1) shall ultimately get detected at a certain time point during the following 7 to 24 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_2 and prop_3) imply finally [7,24] prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3803,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Whenever (prop_3) and (prop_2), then in response (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply prop_1)"
+      }
+    ]
+  },
+  {
+    "index": 3808,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that (prop_1), then in response simultaneously (prop_2)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply prop_2)"
+      }
+    ]
+  },
+  {
+    "index": 3831,
+    "messages": [
+      {
+        "role": "user",
+        "content": "On condition that the event that (prop_3) happens and the scenario that (prop_2) occurs, then in response for each time point in the first 3234 to 4305 time units, the event that (prop_1) has to get detected at a certain time point after between 65 to 65 time units."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply globally [3234,4305] (finally [3234,4305] prop_1))"
+      }
+    ]
+  },
+  {
+    "index": 3837,
+    "messages": [
+      {
+        "role": "user",
+        "content": "It is always the case that if the transition action that (prop_1) gets observed, then in response promptly (prop_2) and (prop_3)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally (prop_1 imply (prop_2 and prop_3))"
+      }
+    ]
+  },
+  {
+    "index": 3850,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Globally, during the interval that (prop_3), and the event that (prop_2) does not take place, then in response simultaneously the transition action that (prop_4) shall get detected or (prop_1)."
+      },
+      {
+        "role": "assistant",
+        "content": "globally ((prop_3 and prop_2) imply (prop_4 or prop_1))"
+      }
+    ]
+  }
+]

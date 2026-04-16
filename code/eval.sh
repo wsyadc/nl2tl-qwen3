@@ -1,0 +1,12 @@
+python3 /mnt/pfs/jh/Users/wangshenyang/working_paper/NL2TL/code/0128/eval_qwen3_accuracy.py \
+  --model /mnt/pfs/jh/Users/wangshenyang/working_paper/trained_models/1.7B_direct_0222/checkpoint-1647 \
+  --dtype bf16 \
+  --num_beams 3 \
+  --batch_size 64 \
+  --device cuda \
+  --test_jsonl /mnt/pfs/jh/Users/wangshenyang/working_paper/data/data_train_nothink/test.jsonl \
+  --save_predictions /mnt/pfs/jh/Users/wangshenyang/working_paper/NL2TL/result/Qwen3-1.7B_DPO_335_canonical_test.jsonl \
+  --print_samples 1 \
+  --fix_mistral_regex \
+  --save_mismatches /mnt/pfs/jh/Users/wangshenyang/working_paper/NL2TL/result/Qwen3-1.7B_DPO_335_canonical_mismatches_test.jsonl \
+  --limit 0
